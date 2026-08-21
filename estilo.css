@@ -10,42 +10,81 @@ header{
     height: 10vh;
     background: linear-gradient(
         90deg,
-        #115c18 0%,
-        #376F56 42%,
-        #527C68 50%,
-        #DDE5DF 58%,
-        #F4F5F1 100%);
+          #113d05,
+ #0c7e3f,
+ #165a1a,
+#e4ff40,
+ #fffb8c);
+        font-family: "Montserrat", sans-serif;
+        display: flex;      
+       align-items: center;
 }
+
+
 main{
     display: flex;
     height: 80vh;
     width: 100%;
     background: linear-gradient(
         90deg,
-        #115c18 0%,
-        #376F56 42%,
-        #527C68 50%,
-        #DDE5DF 58%,
-        #F4F5F1 100%)
-}
+         #113d05,
+ #0c7e3f,
+ #165a1a,
+#e4ff40,
+ #fffb8c);}
 
 
 /* EDIÇÂO DOS ELEMENTOS SEPARADAMENTE */
 
+#bio{
+    font-size: 104px;  
+  font-weight: bold;   
+  color: #4d8d3f;        
+  line-height: 1;
+  margin-top: 20px;
+  position: relative;
+  left: 0;
+  margin-left: 20px;
+}
+#explore{
+    margin-top: 50px;
+    font-size: 50px;  
+  font-weight: bold;   
+  color: #69a02a;        
+  line-height: 1;
+  position: relative;
+  left: 0;
+}
+
 #logo{
-    height: 320px;
+    margin-left: 20px;
+    margin-top: 150px;
+    height: 300px;        
+  width: auto;       
+  display: flex;
+  position: fixed;
+  right: 0;
     
 }
+
+#folhas{
+    height: 500px;
+    width: 800px;
+    bottom: 0;
+    position: fixed;
+    rotate: 180deg;
+}
+
 #oqvc{
     color: #26332A;
     margin-top: 20px;
     margin-right: 15px;
-    font-size: large;
+    font-size: 25px;
 }
 
 #desc{
     color: #045e2d;
-    font-size: 30px;
+    font-size: 50px;
 }
 
 #pesq
@@ -60,9 +99,9 @@ main{
         background:
             linear-gradient(
                 135deg,
-                #48762d,
-                #55b442 30%,
-                #247037 70%,
+                #abda91,
+                #94b38e 30%,
+                #74c989 70%,
                 #1d4d21);
 
                  border: 3px solid #183e28;
@@ -129,15 +168,16 @@ main{
 
     #input{
 
-        width: 300px;
+    width: 300px;
     height: 40px;
 
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
 
     border: 0;
-    border-radius: 0 12px 12px 0;
+    border-radius:   12px 12px ;
     border-color: #183e28;
 
     color: rgba(75, 22, 6, 0.897);
@@ -148,8 +188,8 @@ main{
 
     background: linear-gradient(
         180deg,
-        #83bd3b,
-        #4e922e)
+        #87a364,
+        #557247)
     }
 
 #div2{
@@ -162,6 +202,7 @@ main{
     color: #26332A;
     flex-direction: column;
     gap: 15px;
+    
 }
 
 #div1{
@@ -180,9 +221,9 @@ footer{
     height: 10vh;
     background: linear-gradient(
         90deg,
-        #35240e 0%,
-        #376F56 42%,
-        #527C68 50%,
-        #DDE5DF 58%,
-        #F4F5F1 100%);
+     #113d05,
+ #0c7e3f,
+ #165a1a,
+#e4ff40,
+ #fffb8c);
 }
