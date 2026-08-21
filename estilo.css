@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    
+    width: 100vw;
+    height: 10vh;
+    background: linear-gradient(
+        90deg,
+          #113d05,
+ #0c7e3f,
+ #165a1a,
+#e4ff40,
+ #fffb8c);
+        font-family: "Montserrat", sans-serif;
+        display: flex;      
+       align-items: center;
+}
+
+
+main{
+    display: flex;
+    height: 80vh;
+    width: 100%;
+    background: linear-gradient(
+        90deg,
+         #113d05,
+ #0c7e3f,
+ #165a1a,
+#e4ff40,
+ #fffb8c);}
+
+
+/* EDIÇÂO DOS ELEMENTOS SEPARADAMENTE */
+
+#bio{
+    font-size: 104px;  
+  font-weight: bold;   
+  color: #4d8d3f;        
+  line-height: 1;
+  margin-top: 20px;
+  position: relative;
+  left: 0;
+  margin-left: 20px;
+}
+#explore{
+    margin-top: 50px;
+    font-size: 50px;  
+  font-weight: bold;   
+  color: #69a02a;        
+  line-height: 1;
+  position: relative;
+  left: 0;
+}
+
+#logo{
+    margin-left: 20px;
+    margin-top: 150px;
+    height: 300px;        
+  width: auto;       
+  display: flex;
+  position: fixed;
+  right: 0;
+    
+}
+
+#folhas{
+    height: 500px;
+    width: 800px;
+    bottom: 0;
+    position: fixed;
+    rotate: 180deg;
+}
+
+#oqvc{
+    color: #26332A;
+    margin-top: 20px;
+    margin-right: 15px;
+    font-size: 25px;
+}
+
+#desc{
+    color: #045e2d;
+    font-size: 50px;
+}
+
+#pesq
+    {position: relative;
+        display: flex;
+        align-items: center;
+        width: 300px;
+        height: 40px;
+        padding: 5px;
+        border-radius: 18px;
+
+        background:
+            linear-gradient(
+                135deg,
+                #abda91,
+                #94b38e 30%,
+                #74c989 70%,
+                #1d4d21);
+
+                 border: 3px solid #183e28;
+
+                 box-shadow:
+            0 8px 20px rgba(0,0,0,.35),
+            inset 0 2px 2px rgba(255,255,255,.25);
+            
+            z-index: 0;
+
+            justify-content: center;
+            align-items: center;
+            
+    }
+
+    #pesq{
+        padding: 15px 30px;
+  font-size: 16px; 
+  cursor: pointer;
+    }
+
+    #pesq:hover{
+        transform: scale(2);
+    }
+
+    #pesq:hover{
+        transform: scale(0.95);
+    }
+
+    #pesq::before{
+
+         content: "";
+        position: absolute;
+        inset: -7px;
+        border-radius: 22px;
+
+        border: 3px solid #3f7d35;
+
+        box-shadow:
+            0 0 8px #73b84c,
+            inset 0 0 8px rgba(71,130,52,.8);
+
+        pointer-events: none;
+        
+       
+    }
+
+    #pesq::after{
+
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 18px;
+        left: -3px;
+        bottom: -10px;
+
+        border-bottom: 4px solid #397333;
+        border-radius: 50%;
+
+        transform: rotate(-2deg);
+        pointer-events: none;
+        
+    }
+
+    #input{
+
+    width: 300px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border: 0;
+    border-radius:   12px 12px ;
+    border-color: #183e28;
+
+    color: rgba(75, 22, 6, 0.897);
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background: linear-gradient(
+        180deg,
+        #87a364,
+        #557247)
+    }
+
+#div2{
+    height: 80vh;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent; 
+    color: #26332A;
+    flex-direction: column;
+    gap: 15px;
+    
+}
+
+#div1{
+    height: 80vh;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:transparent;
+   color: #26332A;;
+   gap: 20px;
+}
+
+footer{
+    width: 100vw;
+    height: 10vh;
+    background: linear-gradient(
+        90deg,
+     #113d05,
+ #0c7e3f,
+ #165a1a,
+#e4ff40,
+ #fffb8c);
+}
