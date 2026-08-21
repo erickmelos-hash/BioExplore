@@ -1,0 +1,74 @@
+RESPONSABILIDADES
+
+index.html
+    ↓
+estrutura da página
+
+style.css
+    ↓
+aparência
+
+main.js
+    ↓
+coordena tudo
+
+animalApi.js
+    ↓
+consulta a API
+
+fbConfig.js
+    ↓
+configura o Firebase
+
+crud.js
+    ↓
+salva/lê dados do Firebase
+
+ui.js
+    ↓
+cria/atualiza as boxes na tela
+
+
+              FLUXO DE FUNCIONAMENTO DO PROGRAMA
+
+                         USUÁRIO
+                            │
+                            │ "papagaio"
+                            ▼
+                     ┌─────────────┐
+                     │   index     │
+                     │    HTML     │
+                     └──────┬──────┘
+                            │
+                            ▼
+                     ┌─────────────┐
+                     │   main.js   │
+                     └──────┬──────┘
+                            │
+                  ┌─────────┴─────────┐
+                  │                   │
+                  ▼                   ▼
+          ┌──────────────┐    ┌──────────────────┐
+          │ animalApi.js │    │ animalImageApi.js│
+          └──────┬───────┘    └────────┬─────────┘
+                 │                     │
+                 ▼                     ▼
+          API informações         API imagens
+                 │                     │
+                 └──────────┬──────────┘
+                            │
+                            ▼
+                       animalData
+                            │
+                  ┌─────────┴─────────┐
+                  │                   │
+                  ▼                   ▼
+             ┌─────────┐         ┌─────────┐
+             │ crud.js │         │  UI.js  │
+             └────┬────┘         └────┬────┘
+                  │                   │
+                  ▼                   ▼
+              Firebase             DOM
+                  │                   │
+                  ▼                   ▼
+             dados salvos        nova box
