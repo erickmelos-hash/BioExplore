@@ -1,45 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./estilo.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 
 </head>
+
 <body>
     <header>
-       
+
         <img id="logo" src="./logo.png" alt="">
-         <h1 id="bio">Bio</h1>
-         <h1 id="explore">Explore</h1>
+        <h1 id="bio">Bio</h1>
+        <h1 id="explore">Explore</h1>
     </header>
     <main>
 
-    
-    <div id="div1">
-        <input type="text" id="input" spellcheck="false">
-        <label for=""></label>
-        <button id="pesq">Pesquisar</button>
-    </div>
-    <div id="div2">
-        <p id="oqvc">O que você quer </p>
-        <p id="desc"> descobrir?</p>
-        <p id="resultado"></p>
-        <p id="nCientitifico"></p>
-        <p id="nComum"></p>
-        <p id="classificacao"></p>
-        <p id="occurance"></p>
-        <p id="img"></p>
-        <p id="lit"></p>
-        
-    </div>
+
+        <form id="busca-form">
+            <input type="text" id="animal-input" spellcheck="false">
+            <button type="submit">Pesquisar</button>
+        </form>
+
+        <p id="erro-msg" class="hidden"></p>
+
+        <div id="animals-container"></div>
 
     </main>
     <footer></footer>
 </body>
-<script src="main.js"></script>
+<script type="module" src="main.js"></script>
+
 </html>
