@@ -1,22 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>BioExplore</title>
     <link rel="stylesheet" href="./estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
 </head>
+
 <body>
-    <header></header>
-    <div id="div1">
-        <input type="text">
-        <label for=""></label>
-        <button>Pesquise</button>
-    </div>
-    <div>
-        <p>O que você quer descobrir?...</p>
-    </div>
+    <header>
+
+        <img id="logo" src="./logo.png" alt="">
+        <h1 id="bio">Bio</h1>
+        <h1 id="explore">Explore</h1>
+    </header>
+    <main>
+
+
+        <form id="busca-form">
+            <input type="text" id="animal-input" spellcheck="false">
+            <button type="submit">Pesquisar</button>
+        </form>
+
+        <p id="erro-msg" class="hidden"></p>
+
+        <div id="animals-container"></div>
+
+    </main>
     <footer></footer>
 </body>
-<script src="main.js"></script>
+<script type="module" src="main.js"></script>
+
 </html>
