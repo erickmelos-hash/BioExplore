@@ -17,11 +17,14 @@ async function carregarHistorico() {
 
 async function buscarAnimal(nome) {
   const info = await fetchAnimalInfo(nome); // lança erro se não encontrar
-  const imageUrl = await fetchAnimalImage(info.usageKey); // pode vir null
+  const image = await fetchAnimalImage({ canonicalName: info.canonicalName, usageKey: info.usageKey });
 
   const animalData = {
     searchName: nome,
-    imageUrl,
+    imageUrl: image?.imageUrl || null,
+    imageSource: image?.imageSource || null,
+    imageCredit: image?.imageCredit || null,
+    imageCreditUrl: image?.imageCreditUrl || null,
     scientificName: info.scientificName,
     canonicalName: info.canonicalName,
     kingdom: info.kingdom,

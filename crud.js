@@ -7,7 +7,7 @@
 //         ↓
 //      Firebase
 
-import { database } from "./fbConfig";
+import { database } from "./fbConfig.js";
 import { 
     ref,
     push,
@@ -24,6 +24,7 @@ import {
  export async function saveAnimal(animal) {
     const newItemRef = push(animalsRef);
     await set(newItemRef, animal);
+    return newItemRef.key;
  }
 
  // Buscar todos - espera snapshot e retorna os dados

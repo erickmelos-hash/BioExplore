@@ -1,5 +1,23 @@
 const container = document.getElementById("animals-container");
 
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>'"]/g, (character) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#039;", "\"": "&quot;"
+  })[character]);
+}
+
+function createImageMarkup(animalData) {
+  if (!animalData.imageUrl) {
+    return `<div class="animal-img animal-img--indisponivel" role="img" aria-label="Imagem indisponível">Imagem não disponível</div>`;
+  }
+
+  const credit = animalData.imageCredit
+    ? `<a class="image-credit" href="${escapeHtml(animalData.imageCreditUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(animalData.imageSource)} · ${escapeHtml(animalData.imageCredit)}</a>`
+    : "";
+
+  return `<div class="animal-image-wrapper"><img class="animal-img" src="${escapeHtml(animalData.imageUrl)}" alt="${escapeHtml(animalData.canonicalName)}" />${credit}</div>`;
+}
+
 /**
  * @param {string}
  * @param {object}
@@ -12,7 +30,7 @@ export function renderAnimalBox(id, animalData, { onEdit, onDelete }) {
   box.dataset.id = id;
 
   box.innerHTML = `
-    <img class="animal-img" src="${animalData.imageUrl || ""}" alt="${animalData.canonicalName || ""}" />
+    ${createImageMarkup(animalData)}
     <div class="animal-info">
       <h3 class="animal-nome-usuario">${animalData.searchName}</h3>
       <p><strong>Nome científico:</strong> ${animalData.scientificName}</p>
@@ -26,6 +44,11 @@ export function renderAnimalBox(id, animalData, { onEdit, onDelete }) {
       <button class="btn-deletar">Excluir</button>
     </div>
   `;
+
+  box.querySelector(".animal-img:not(.animal-img--indisponivel)")?.addEventListener("error", (event) => {
+    const wrapper = event.currentTarget.closest(".animal-image-wrapper");
+    if (wrapper) wrapper.outerHTML = createImageMarkup({});
+  });
 
   box.querySelector(".btn-editar").addEventListener("click", () => {
     const novoNome = prompt("Editar nome pesquisado:", animalData.searchName);

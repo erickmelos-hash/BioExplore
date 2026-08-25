@@ -28,5 +28,9 @@ export async function fetchAnimalInfo(name) {
     throw new Error("Animal não encontrado.");
   }
 
+  if (data.kingdom !== "Animalia" || !["SPECIES", "SUBSPECIES"].includes(data.rank)) {
+    throw new Error("Pesquise uma espécie animal, de preferência pelo nome científico.");
+  }
+
   return data;
 }
