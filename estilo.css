@@ -76,6 +76,15 @@ main {
   box-shadow: var(--sombra);
 }
 
+.search-instruction {
+  width: min(680px, 100%);
+  margin: 0 auto 12px;
+  color: var(--verde-profundo);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+}
+
 #animal-input {
   min-width: 0;
   flex: 1;
