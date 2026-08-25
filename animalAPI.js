@@ -1,8 +1,3 @@
-// animalApi.js
-
-// searchAnimal(name)
-//         ↓
-//      animal
 
 const GBIF_MATCH_URL = "https://api.gbif.org/v1/species/match";
 
